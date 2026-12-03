@@ -3,33 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DevCore Solutions | Inicio</title>
+  <title>DevCore Solutions — Inicio</title>
   <link rel="icon" href="img/favicon.ico" type="image/x-icon">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <!-- Bootstrap 5 e Iconos -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <!-- Tipografías Google Fonts -->
+  <!-- Tipografías Google Fonts (Playfair Display + Inter) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <!-- Hoja de estilos compartida -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <!-- Estilos compartidos -->
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 
-  <!-- Navbar compartido (3 enlaces principales) -->
-  <nav class="navbar navbar-expand-lg fixed-top navbar-devcore">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-ejecutiva">
     <div class="container">
       <a class="navbar-brand marca d-flex align-items-center gap-2" href="index.html">
-        <img src="img/apple-touch-icon.png" alt="Logo DevCore" width="30" height="30" class="rounded">
-        <span>DevCore <span class="texto-ambar">Solutions</span></span>
+        <img src="img/apple-touch-icon.png" alt="Logo de DevCore" width="30" height="30" class="rounded">
+        <span>DevCore <span class="texto-champan">Solutions</span></span>
       </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Alternar navegación">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="menuNavegacion">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
           <li class="nav-item">
             <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
           </li>
@@ -41,68 +41,68 @@
           </li>
         </ul>
         <form class="d-flex gap-2" role="search" action="nosotros.html#especialidades">
-          <input class="form-control form-control-sm campo-oscuro" type="search" placeholder="Buscar solución..." aria-label="Buscar">
-          <button class="btn btn-outline-info btn-sm" type="submit">Buscar</button>
+          <input class="form-control form-control-sm input-obsidiana" type="search" placeholder="Buscar servicio..." aria-label="Buscar">
+          <button class="btn btn-outline-champan btn-sm" type="submit">Buscar</button>
         </form>
       </div>
     </div>
   </nav>
 
   <main>
-    <!-- Carousel principal -->
-    <div id="carouselDevCore" class="carousel slide" data-bs-ride="carousel">
+    <!-- Carousel -->
+    <div id="carruselInicio" class="carousel slide" data-bs-ride="carousel">
       <div class="carousel-indicators">
-        <button type="button" data-bs-target="#carouselDevCore" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-        <button type="button" data-bs-target="#carouselDevCore" data-bs-slide-to="1" aria-label="Slide 2"></button>
-        <button type="button" data-bs-target="#carouselDevCore" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
       </div>
       <div class="carousel-inner">
         <div class="carousel-item active">
-          <img src="img/banner.jpg" class="d-block w-100" alt="Entorno de programación web">
+          <img src="img/banner.jpg" class="d-block w-100" alt="Estación de trabajo con editor de código y navegador">
           <div class="carousel-caption">
-            <h2 class="h4 fw-bold titulo-destacado">Ingeniería web limpia y escalable</h2>
-            <p class="mb-0 texto-suave">Construimos plataformas digitales rápidas, responsivas y fáciles de mantener.</p>
+            <h2 class="h3 fw-bold titulo-editorial">Código limpio, sitios que funcionan</h2>
+            <p class="mb-0 texto-secundario">Desarrollamos páginas web responsivas y mantenibles para tu negocio.</p>
           </div>
         </div>
         <div class="carousel-item">
-          <img src="img/equipo1.jpg" class="d-block w-100" alt="Arquitectura modular de software">
+          <img src="img/equipo1.jpg" class="d-block w-100" alt="Ilustración de módulos de código organizados">
           <div class="carousel-caption">
-            <h2 class="h4 fw-bold titulo-destacado">Arquitectura orientada a resultados</h2>
-            <p class="mb-0 texto-suave">Estructuras modulares preparadas para acompañar el crecimiento de tu empresa.</p>
+            <h2 class="h3 fw-bold titulo-editorial">Arquitectura modular y escalable</h2>
+            <p class="mb-0 texto-secundario">Estructuras claras que crecen contigo sin perder orden.</p>
           </div>
         </div>
         <div class="carousel-item">
-          <img src="img/equipo2.jpg" class="d-block w-100" alt="Flujo de despliegue continuo">
+          <img src="img/equipo2.jpg" class="d-block w-100" alt="Ilustración de componentes de una aplicación">
           <div class="carousel-caption">
-            <h2 class="h4 fw-bold titulo-destacado">Integración y despliegue continuo</h2>
-            <p class="mb-0 texto-suave">Control de versiones riguroso con Git para entregas seguras sin interrupciones.</p>
+            <h2 class="h3 fw-bold titulo-editorial">Despliegue continuo con Git</h2>
+            <p class="mb-0 texto-secundario">Publicamos tus actualizaciones de forma segura y ordenada.</p>
           </div>
         </div>
       </div>
-      <button class="carousel-control-prev" type="button" data-bs-target="#carouselDevCore" data-bs-slide="prev">
+      <button class="carousel-control-prev" type="button" data-bs-target="#carruselInicio" data-bs-slide="prev">
         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
         <span class="visually-hidden">Anterior</span>
       </button>
-      <button class="carousel-control-next" type="button" data-bs-target="#carouselDevCore" data-bs-slide="next">
+      <button class="carousel-control-next" type="button" data-bs-target="#carruselInicio" data-bs-slide="next">
         <span class="carousel-control-next-icon" aria-hidden="true"></span>
         <span class="visually-hidden">Siguiente</span>
       </button>
     </div>
 
-    <!-- Encabezado Hero -->
-    <section class="container text-center py-5">
-      <span class="badge rounded-pill text-bg-dark border border-secondary px-3 py-2 mb-3">
-        <i class="bi bi-terminal texto-ambar me-1"></i> Consultoría & Desarrollo de Software
-      </span>
-      <h1 class="display-5 fw-bold text-uppercase titulo-destacado mb-3">
-        Transformamos ideas en <span class="texto-ambar">software sólido</span>
+    <!-- Presentación Hero -->
+    <section class="container text-center py-5 my-2">
+      <p class="text-uppercase fw-semibold texto-esmeralda small tracking-wide mb-2">
+        Ingeniería y Desarrollo Digital
+      </p>
+      <h1 class="display-5 fw-bold text-uppercase titulo-editorial mb-3">
+        Transformamos código en <span class="texto-champan">soluciones</span>
       </h1>
-      <p class="lead texto-suave mx-auto mb-4" style="max-width: 700px;">
-        Diseñamos y desarrollamos aplicaciones web modernas aplicando estándares de código limpio, rendimiento óptimo y seguridad desde la primera línea.
+      <p class="lead texto-secundario mx-auto mb-4" style="max-width: 700px;">
+        Potenciamos tu desarrollo digital con herramientas modernas, arquitectura escalable y buenas prácticas de programación.
       </p>
       <div class="d-flex justify-content-center gap-3 flex-wrap">
-        <a href="contactos.html" class="btn btn-ambar btn-lg px-4">
-          <i class="bi bi-chat-square-text me-1"></i> Cotizar proyecto
+        <a href="contactos.html" class="btn btn-esmeralda btn-lg px-4">
+          <i class="bi bi-chat-dots me-1"></i> Escríbenos
         </a>
         <a href="nosotros.html" class="btn btn-outline-light btn-lg px-4">
           Conoce nuestra historia
@@ -110,35 +110,34 @@
       </div>
     </section>
 
-    <!-- Sección Destacado + Promoción -->
-    <section class="container pb-5" id="auditoria">
+    <!-- Destacado + Promoción -->
+    <section class="container pb-5" id="promo">
       <div class="row g-4 align-items-stretch">
         <div class="col-md-5">
-          <div class="bloque-panel h-100 p-4 text-center d-flex flex-column justify-content-center align-items-center">
-            <div class="badge-icono rounded-circle d-flex align-items-center justify-content-center mb-3">
-              <i class="bi bi-shield-check"></i>
+          <div class="caja-editorial h-100 p-4 text-center d-flex flex-column justify-content-center align-items-center">
+            <div class="sello-icono rounded-circle d-flex align-items-center justify-content-center mb-3">
+              <i class="bi bi-patch-check-fill"></i>
             </div>
-            <h2 class="h5 fw-bold titulo-destacado">Estándar de Calidad</h2>
-            <p class="texto-suave mb-0">
-              Cada entrega pasa por revisión de arquitectura, pruebas responsivas y optimización de carga antes de salir a producción.
+            <h2 class="h4 fw-bold titulo-editorial">Código revisado</h2>
+            <p class="texto-secundario small mb-0">
+              Cada entrega pasa por revisión de código para asegurar calidad, seguridad y facilidad de mantenimiento.
             </p>
           </div>
         </div>
         <div class="col-md-7">
-          <div class="bloque-destacado h-100 p-4 d-flex flex-column justify-content-between">
+          <div class="caja-destacada-oro h-100 p-4 p-lg-5 d-flex flex-column justify-content-between">
             <div>
-              <p class="text-uppercase fw-bold texto-ambar small mb-1">Diagnóstico técnico sin costo</p>
-              <h2 class="h3 fw-bold titulo-destacado">Auditoría Inicial de Código y Rendimiento</h2>
-              <p class="texto-suave">
-                Evaluamos la estructura HTML/CSS, tiempos de respuesta y buenas prácticas de tu sitio actual para entregarte un plan de mejora accionable.
+              <p class="text-uppercase fw-bold texto-champan small mb-1">Promoción de lanzamiento</p>
+              <h2 class="h3 fw-bold titulo-editorial mb-2">Auditoría de código gratuita</h2>
+              <p class="texto-secundario">
+                Analizamos la estructura, el rendimiento y la seguridad de tu proyecto web y te entregamos un informe con mejoras priorizadas.
               </p>
             </div>
             <div class="pt-2">
-              <span class="small texto-suave d-block mb-2">Selecciona el perfil de tu organización:</span>
-              <div class="btn-group" role="group" aria-label="Perfil de empresa">
-                <a href="contactos.html" class="btn btn-ambar btn-sm">Startup / Emprendedor</a>
-                <a href="contactos.html" class="btn btn-outline-light btn-sm">Pyme</a>
-                <a href="contactos.html" class="btn btn-outline-light btn-sm">Corporativo</a>
+              <div class="btn-group" role="group" aria-label="Tipo de cliente">
+                <a href="contactos.html" class="btn btn-esmeralda btn-sm px-3">Emprendedor</a>
+                <a href="contactos.html" class="btn btn-outline-light btn-sm px-3">Pyme</a>
+                <a href="contactos.html" class="btn btn-outline-light btn-sm px-3">Empresa</a>
               </div>
             </div>
           </div>
@@ -146,54 +145,54 @@
       </div>
     </section>
 
-    <!-- Sección Soluciones Destacadas -->
-    <section class="container py-4">
-      <div class="text-center mb-4">
-        <h2 class="text-uppercase fw-bold titulo-destacado">Soluciones Destacadas</h2>
-        <p class="texto-suave">Nuestros paquetes más solicitados para impulsar tu presencia digital</p>
+    <!-- Nuestros Servicios -->
+    <section class="container py-4" id="servicios">
+      <div class="text-center mb-5">
+        <h2 class="text-uppercase fw-bold titulo-editorial">Nuestros servicios</h2>
+        <p class="texto-secundario">Soluciones construidas bajo estándares profesionales de desarrollo</p>
       </div>
       <div class="row g-4">
         <div class="col-12 col-md-6 col-lg-4">
-          <div class="bloque-panel bloque-panel-hover h-100 d-flex flex-column overflow-hidden">
-            <img src="img/banner.jpg" class="img-fluid img-servicio" alt="Desarrollo web responsivo">
+          <div class="caja-editorial caja-editorial-hover h-100 d-flex flex-column overflow-hidden">
+            <img src="img/banner.jpg" class="img-fluid img-proyecto" alt="Entorno de desarrollo web con código y vista previa">
             <div class="p-4 text-center flex-grow-1 d-flex flex-column justify-content-between">
               <div>
-                <h3 class="h5 text-uppercase fw-bold titulo-destacado">Sitio Corporativo Web</h3>
-                <p class="texto-suave small">
-                  Diseño multipágina adaptable a móviles y escritorio con optimización de velocidad y estructura limpia.
+                <h3 class="h5 text-uppercase fw-bold titulo-editorial mb-2">Desarrollo web</h3>
+                <p class="texto-secundario small">
+                  Sitios institucionales y plataformas e-commerce, responsivos y listos para cualquier dispositivo.
                 </p>
               </div>
-              <a href="contactos.html" class="btn btn-ambar w-100 mt-3">Solicitar propuesta</a>
+              <a href="contactos.html" class="btn btn-esmeralda w-100 mt-3">Pedir cotización</a>
             </div>
           </div>
         </div>
 
         <div class="col-12 col-md-6 col-lg-4">
-          <div class="bloque-panel bloque-panel-hover h-100 d-flex flex-column overflow-hidden">
-            <img src="img/equipo1.jpg" class="img-fluid img-servicio" alt="Plataforma a medida">
+          <div class="caja-editorial caja-editorial-hover h-100 d-flex flex-column overflow-hidden">
+            <img src="img/equipo1.jpg" class="img-fluid img-proyecto" alt="Diagrama de módulos de arquitectura backend">
             <div class="p-4 text-center flex-grow-1 d-flex flex-column justify-content-between">
               <div>
-                <h3 class="h5 text-uppercase fw-bold titulo-destacado">Sistema Web a Medida</h3>
-                <p class="texto-suave small">
-                  Integración de bases de datos, paneles de gestión y APIs seguras para automatizar tus procesos.
+                <h3 class="h5 text-uppercase fw-bold titulo-editorial mb-2">Arquitectura backend</h3>
+                <p class="texto-secundario small">
+                  Bases de datos, APIs y servicios organizados en módulos que escalan con tu negocio.
                 </p>
               </div>
-              <a href="contactos.html" class="btn btn-outline-warning w-100 mt-3">Solicitar propuesta</a>
+              <a href="contactos.html" class="btn btn-outline-champan w-100 mt-3">Pedir cotización</a>
             </div>
           </div>
         </div>
 
         <div class="col-12 col-md-6 col-lg-4 mx-md-auto mx-lg-0">
-          <div class="bloque-panel bloque-panel-hover h-100 d-flex flex-column overflow-hidden">
-            <img src="img/equipo2.jpg" class="img-fluid img-servicio" alt="Despliegue en la nube">
+          <div class="caja-editorial caja-editorial-hover h-100 d-flex flex-column overflow-hidden">
+            <img src="img/equipo2.jpg" class="img-fluid img-proyecto" alt="Diagrama de componentes para despliegue en la nube">
             <div class="p-4 text-center flex-grow-1 d-flex flex-column justify-content-between">
               <div>
-                <h3 class="h5 text-uppercase fw-bold titulo-destacado">Despliegue y Soporte</h3>
-                <p class="texto-suave small">
-                  Publicación en la nube con Git, monitoreo continuo y mantenimiento preventivo de tu plataforma.
+                <h3 class="h5 text-uppercase fw-bold titulo-editorial mb-2">Despliegue cloud</h3>
+                <p class="texto-secundario small">
+                  Publicación en la nube con Git y GitHub Pages, con actualizaciones continuas y sin interrupciones.
                 </p>
               </div>
-              <a href="nosotros.html#especialidades" class="btn btn-outline-info w-100 mt-3">Ver especialidades</a>
+              <a href="nosotros.html#especialidades" class="btn btn-outline-light w-100 mt-3">Más información</a>
             </div>
           </div>
         </div>
@@ -201,25 +200,26 @@
     </section>
   </main>
 
-  <!-- Footer compartido -->
-  <footer class="footer-devcore py-4 mt-5">
+  <!-- Pie de página -->
+  <footer class="footer-ejecutivo py-4 mt-5">
     <div class="container">
       <div class="row align-items-center gy-3 text-center text-md-start">
         <div class="col-md-5">
-          <span class="fw-bold"><i class="bi bi-cpu texto-ambar me-1"></i> DevCore Solutions</span>
-          <span class="texto-suave small d-block d-sm-inline"> &mdash; &copy; 2026 Todos los derechos reservados.</span>
+          <i class="bi bi-code-slash texto-esmeralda"></i> <span class="fw-semibold">DevCore Solutions</span>
+          <span class="texto-secundario small">&mdash; Copyright 2026. Todos los derechos reservados.</span>
         </div>
         <div class="col-md-4 text-center">
-          <div class="btn-group btn-group-sm" role="group" aria-label="Navegación pie de página">
+          <div class="btn-group btn-group-sm" role="group" aria-label="Enlaces rápidos">
             <a href="index.html" class="btn btn-outline-secondary">Inicio</a>
             <a href="nosotros.html" class="btn btn-outline-secondary">Nosotros</a>
             <a href="contactos.html" class="btn btn-outline-secondary">Contactos</a>
           </div>
         </div>
         <div class="col-md-3 text-md-end">
-          <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub" class="redes-link me-3"><i class="bi bi-github"></i></a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="redes-link me-3"><i class="bi bi-linkedin"></i></a>
-          <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="X" class="redes-link"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub" class="enlace-social me-3"><i class="bi bi-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="enlace-social me-3"><i class="bi bi-linkedin"></i></a>
+          <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="X (Twitter)" class="enlace-social me-3"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://discord.com" target="_blank" rel="noopener" aria-label="Discord" class="enlace-social"><i class="bi bi-discord"></i></a>
         </div>
       </div>
     </div>
