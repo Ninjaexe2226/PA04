@@ -3,33 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DevCore Solutions | Nosotros</title>
+  <title>DevCore Solutions — Nosotros</title>
   <link rel="icon" href="img/favicon.ico" type="image/x-icon">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <!-- Bootstrap 5 e Iconos -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <!-- Tipografías Google Fonts -->
+  <!-- Tipografías Google Fonts (Playfair Display + Inter) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <!-- Hoja de estilos compartida -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <!-- Estilos compartidos -->
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 
-  <!-- Navbar compartido (3 enlaces principales) -->
-  <nav class="navbar navbar-expand-lg fixed-top navbar-devcore">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-ejecutiva">
     <div class="container">
       <a class="navbar-brand marca d-flex align-items-center gap-2" href="index.html">
-        <img src="img/apple-touch-icon.png" alt="Logo DevCore" width="30" height="30" class="rounded">
-        <span>DevCore <span class="texto-ambar">Solutions</span></span>
+        <img src="img/apple-touch-icon.png" alt="Logo de DevCore" width="30" height="30" class="rounded">
+        <span>DevCore <span class="texto-champan">Solutions</span></span>
       </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Alternar navegación">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="menuNavegacion">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
           <li class="nav-item">
             <a class="nav-link" href="index.html">Inicio</a>
           </li>
@@ -40,165 +40,169 @@
             <a class="nav-link" href="contactos.html">Contactos</a>
           </li>
         </ul>
-        <a href="contactos.html" class="btn btn-ambar btn-sm">Cotiza tu proyecto</a>
+        <a href="contactos.html" class="btn btn-outline-champan btn-sm">Cotiza tu proyecto</a>
       </div>
     </div>
   </nav>
 
   <main class="container py-5">
-    <!-- Título de página -->
     <header class="text-center mb-5">
-      <h1 class="display-5 fw-bold text-uppercase titulo-destacado">Sobre Nosotros</h1>
-      <p class="lead texto-suave mx-auto" style="max-width: 680px;">
-        Un estudio de ingeniería de software enfocado en crear soluciones web claras, ordenadas y sostenibles en el tiempo.
+      <h1 class="display-5 fw-bold text-uppercase titulo-editorial">Sobre nosotros</h1>
+      <p class="lead texto-secundario mx-auto" style="max-width: 680px;">
+        Un equipo de desarrolladores que convierte ideas en software ordenado y sostenible.
       </p>
     </header>
 
-    <!-- Bloque Nuestra Historia -->
-    <section class="bloque-panel p-4 p-lg-5 mb-5">
+    <!-- Historia -->
+    <section class="caja-editorial p-4 p-lg-5 mb-5">
       <div class="row g-4 align-items-center">
-        <div class="col-lg-6">
-          <img src="img/banner.jpg" class="img-fluid rounded border border-secondary" alt="Espacio de trabajo del equipo DevCore">
+        <div class="col-md-6">
+          <img src="img/banner.jpg" class="img-fluid rounded border border-secondary" alt="Escritorio de trabajo del equipo de DevCore con dos monitores">
         </div>
-        <div class="col-lg-6">
-          <span class="text-uppercase fw-bold texto-sky small">Nuestra trayectoria</span>
-          <h2 class="fw-bold titulo-destacado mt-1 mb-3">Nuestra Historia</h2>
-          <p class="texto-suave">
-            DevCore Solutions nació en Lima con el propósito de ayudar a empresas y emprendedores a digitalizar sus operaciones sin deuda técnica. Estandarizamos flujos de trabajo con Git, diseño responsivo y arquitecturas modulares desde el primer día.
+        <div class="col-md-6">
+          <p class="text-uppercase fw-semibold texto-esmeralda small mb-1">Identidad Corporativa</p>
+          <h2 class="fw-bold titulo-editorial mb-3">Nuestra historia</h2>
+          <p class="texto-secundario">
+            DevCore Solutions nació en Lima con una idea simple: que ningún equipo pierda tiempo buscando cómo empezar un proyecto. Reunimos documentación, estructura de carpetas y herramientas en una base clara para que cada desarrollador aporte desde el primer día.
           </p>
           <p class="fst-italic border-start border-warning border-3 ps-3 my-3 text-light">
-            "El mejor software no es el más complejo, sino el que cualquier desarrollador puede entender, escalar y mantener."
+            "Un buen código no solo funciona, también se entiende y se hereda."
           </p>
-          <a href="contactos.html#ubicacion" class="btn btn-ambar mt-2">
-            <i class="bi bi-geo-alt-fill me-1"></i> Ubica nuestra oficina
+          <a href="contactos.html#mapa" class="btn btn-esmeralda mt-2">
+            <i class="bi bi-geo-alt-fill me-1"></i> Visítanos
           </a>
         </div>
       </div>
     </section>
 
-    <!-- Nuestros Pilares -->
+    <!-- Pilares -->
     <section class="mb-5">
-      <h2 class="text-center text-uppercase fw-bold titulo-destacado mb-4">Nuestros Pilares</h2>
+      <h2 class="text-center text-uppercase fw-bold titulo-editorial mb-4">Nuestros pilares</h2>
       <div class="row g-4">
         <div class="col-md-4">
-          <div class="bloque-panel bloque-panel-hover h-100 p-4 text-center">
-            <div class="badge-icono rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3">
-              <i class="bi bi-code-square"></i>
+          <div class="caja-editorial caja-editorial-hover h-100 p-4 text-center">
+            <div class="sello-icono rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-check-circle-fill"></i>
             </div>
-            <h3 class="h5 fw-bold titulo-destacado">Código Mantenible</h3>
-            <p class="texto-suave small mb-0">
-              HTML semántico, hojas de estilo organizadas y componentes reutilizables documentados para cada proyecto.
+            <h3 class="h5 fw-bold titulo-editorial">Código limpio</h3>
+            <p class="texto-secundario small mb-0">
+              Estructura semántica, nombres claros y estilos reutilizables que cualquier persona del equipo puede mantener.
             </p>
           </div>
         </div>
         <div class="col-md-4">
-          <div class="bloque-panel bloque-panel-hover h-100 p-4 text-center">
-            <div class="badge-icono rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3">
-              <i class="bi bi-git"></i>
+          <div class="caja-editorial caja-editorial-hover h-100 p-4 text-center">
+            <div class="sello-icono rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-people-fill"></i>
             </div>
-            <h3 class="h5 fw-bold titulo-destacado">Flujo Colaborativo</h3>
-            <p class="texto-suave small mb-0">
-              Control de versiones transparente en GitHub con revisiones constantes y comunicación directa con el cliente.
+            <h3 class="h5 fw-bold titulo-editorial">Trabajo colaborativo</h3>
+            <p class="texto-secundario small mb-0">
+              Control de versiones con Git y revisiones constantes para avanzar juntos sin pisarnos el trabajo.
             </p>
           </div>
         </div>
         <div class="col-md-4">
-          <div class="bloque-panel bloque-panel-hover h-100 p-4 text-center">
-            <div class="badge-icono rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3">
-              <i class="bi bi-speedometer2"></i>
+          <div class="caja-editorial caja-editorial-hover h-100 p-4 text-center">
+            <div class="sello-icono rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-rocket-takeoff-fill"></i>
             </div>
-            <h3 class="h5 fw-bold titulo-destacado">Rendimiento Real</h3>
-            <p class="texto-suave small mb-0">
-              Optimización de recursos gráficos y tiempos de carga para ofrecer una experiencia fluida en móvil y escritorio.
+            <h3 class="h5 fw-bold titulo-editorial">Entrega continua</h3>
+            <p class="texto-secundario small mb-0">
+              Publicamos mejoras de forma frecuente y segura para que veas resultados desde las primeras semanas.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Nuestras Especialidades (trasladado aquí) -->
+    <!-- Especialidades (ubicadas en Nosotros) -->
     <section class="mb-5" id="especialidades">
       <div class="text-center mb-4">
-        <h2 class="text-uppercase fw-bold titulo-destacado">Nuestras Especialidades</h2>
-        <p class="texto-suave">Áreas técnicas en las que acompañamos el crecimiento de tu organización</p>
+        <h2 class="text-uppercase fw-bold titulo-editorial">Nuestras especialidades</h2>
+        <p class="texto-secundario">Áreas técnicas en las que acompañamos cada proyecto</p>
       </div>
       <div class="row g-4">
         <div class="col-md-6 col-lg-3">
-          <div class="bloque-panel bloque-panel-hover h-100 p-4 d-flex flex-column justify-content-between">
+          <div class="caja-editorial caja-editorial-hover h-100 p-4 d-flex flex-column justify-content-between">
             <div>
-              <i class="bi bi-window-sidebar fs-2 texto-ambar mb-2 d-block"></i>
-              <h3 class="h5 fw-bold titulo-destacado">Desarrollo Frontend</h3>
-              <p class="texto-suave small">
-                Maquetación responsiva con HTML5, CSS3 y Bootstrap 5 enfocada en accesibilidad y experiencia de usuario.
+              <i class="bi bi-layout-text-window-reverse fs-3 texto-esmeralda mb-2 d-block"></i>
+              <h3 class="h5 fw-bold titulo-editorial">Desarrollo web</h3>
+              <p class="texto-secundario small">
+                Interfaces responsivas, accesibles y bien estructuradas con HTML5, CSS3 y Bootstrap 5.
               </p>
             </div>
-            <a href="contactos.html" class="btn btn-outline-warning btn-sm mt-2">Consultar</a>
+            <a href="contactos.html" class="btn btn-outline-champan btn-sm mt-2">Consultar</a>
           </div>
         </div>
-
         <div class="col-md-6 col-lg-3">
-          <div class="bloque-panel bloque-panel-hover h-100 p-4 d-flex flex-column justify-content-between">
+          <div class="caja-editorial caja-editorial-hover h-100 p-4 d-flex flex-column justify-content-between">
             <div>
-              <i class="bi bi-hdd-stack fs-2 texto-sky mb-2 d-block"></i>
-              <h3 class="h5 fw-bold titulo-destacado">Arquitectura Backend</h3>
-              <p class="texto-suave small">
-                Construcción de APIs REST, integración de bases de datos relacionales y lógica de servidor escalable.
+              <i class="bi bi-diagram-3 fs-3 texto-champan mb-2 d-block"></i>
+              <h3 class="h5 fw-bold titulo-editorial">Arquitectura backend</h3>
+              <p class="texto-secundario small">
+                Diseño de bases de datos, APIs REST y servicios modulares preparados para crecer.
               </p>
             </div>
-            <a href="contactos.html" class="btn btn-outline-info btn-sm mt-2">Consultar</a>
+            <a href="contactos.html" class="btn btn-outline-champan btn-sm mt-2">Consultar</a>
           </div>
         </div>
-
         <div class="col-md-6 col-lg-3">
-          <div class="bloque-panel bloque-panel-hover h-100 p-4 d-flex flex-column justify-content-between">
+          <div class="caja-editorial caja-editorial-hover h-100 p-4 d-flex flex-column justify-content-between">
             <div>
-              <i class="bi bi-cloud-arrow-up fs-2 texto-ambar mb-2 d-block"></i>
-              <h3 class="h5 fw-bold titulo-destacado">Despliegue Cloud</h3>
-              <p class="texto-suave small">
-                Publicación continua en GitHub Pages y servidores cloud con control de versiones y respaldos automáticos.
+              <i class="bi bi-cloud-check fs-3 texto-esmeralda mb-2 d-block"></i>
+              <h3 class="h5 fw-bold titulo-editorial">Despliegue cloud</h3>
+              <p class="texto-secundario small">
+                Publicación en la nube con Git y GitHub Pages con actualizaciones ordenadas y seguras.
               </p>
             </div>
-            <a href="contactos.html" class="btn btn-outline-warning btn-sm mt-2">Consultar</a>
+            <a href="contactos.html" class="btn btn-outline-champan btn-sm mt-2">Consultar</a>
           </div>
         </div>
-
         <div class="col-md-6 col-lg-3">
-          <div class="bloque-panel bloque-panel-hover h-100 p-4 d-flex flex-column justify-content-between">
+          <div class="caja-editorial caja-editorial-hover h-100 p-4 d-flex flex-column justify-content-between">
             <div>
-              <i class="bi bi-bug fs-2 texto-sky mb-2 d-block"></i>
-              <h3 class="h5 fw-bold titulo-destacado">Auditoría de Código</h3>
-              <p class="texto-suave small">
-                Revisión de estructura, refactorización de estilos y optimización de tiempos de carga en sitios existentes.
+              <i class="bi bi-shield-lock fs-3 texto-champan mb-2 d-block"></i>
+              <h3 class="h5 fw-bold titulo-editorial">Auditoría de código</h3>
+              <p class="texto-secundario small">
+                Diagnóstico de estructura, rendimiento y seguridad con un plan de mejoras priorizadas.
               </p>
             </div>
-            <a href="contactos.html" class="btn btn-outline-info btn-sm mt-2">Consultar</a>
+            <a href="contactos.html" class="btn btn-outline-champan btn-sm mt-2">Consultar</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Nuestro Equipo -->
+    <!-- Equipo -->
     <section>
-      <h2 class="text-center text-uppercase fw-bold titulo-destacado mb-4">Nuestro Equipo</h2>
-      <div class="row g-4 justify-content-center">
-        <div class="col-md-6 col-lg-5">
-          <div class="bloque-panel bloque-panel-hover h-100 p-4 text-center">
-            <img src="img/avatar.jpg" class="rounded-circle avatar-equipo mb-3" alt="Aitor Cavero Camacho">
-            <h3 class="h5 fw-bold titulo-destacado mb-1">Aitor Cavero Camacho</h3>
-            <span class="badge text-bg-warning text-dark mb-2">Lead Frontend & Arquitectura Web</span>
-            <p class="texto-suave small mb-0">
-              Especialista en desarrollo web responsivo, sistemas de diseño con Bootstrap y optimización de interfaces.
+      <h2 class="text-center text-uppercase fw-bold titulo-editorial mb-4">Nuestro equipo</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="caja-editorial caja-editorial-hover h-100 p-4 text-center">
+            <img src="img/avatar.jpg" class="rounded-circle retrato-equipo mb-3" alt="Foto de Aitor Cavero Camacho">
+            <h3 class="h5 fw-bold titulo-editorial mb-1">Aitor Cavero Camacho</h3>
+            <p class="texto-secundario small mb-0">
+              Software Developer. Responsable del desarrollo web y del blog técnico de DevCore.
             </p>
           </div>
         </div>
-
-        <div class="col-md-6 col-lg-5">
-          <div class="bloque-panel bloque-panel-hover h-100 p-4 text-center">
-            <img src="img/publicidad.jpg" class="rounded-circle avatar-equipo mb-3" alt="Equipo de Infraestructura y Cloud">
-            <h3 class="h5 fw-bold titulo-destacado mb-1">Área de Cloud & DevOps</h3>
-            <span class="badge text-bg-info text-dark mb-2">Despliegue & Automatización</span>
-            <p class="texto-suave small mb-0">
-              Responsables de la integración continua, seguridad de servidores y publicación en entornos cloud.
+        <div class="col-md-6 col-lg-4">
+          <div class="caja-editorial caja-editorial-hover h-100 p-4 text-center">
+            <div class="sello-icono rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 130px; height: 130px; font-size: 3rem;">
+              <i class="bi bi-hdd-network"></i>
+            </div>
+            <h3 class="h5 fw-bold titulo-editorial mb-1">Equipo de infraestructura</h3>
+            <p class="texto-secundario small mb-0">
+              Encargado de bases de datos, servidores y despliegue continuo en la nube.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-12 col-lg-4">
+          <div class="caja-editorial caja-editorial-hover h-100 p-4 text-center">
+            <img src="img/publicidad.jpg" class="img-fluid rounded border border-secondary mb-3" style="max-height: 130px; object-fit: cover;" alt="Ilustración de un documento de código con botón de acción">
+            <h3 class="h5 fw-bold titulo-editorial mb-1">Herramientas a medida</h3>
+            <p class="texto-secundario small mb-0">
+              Creamos utilidades y paneles para que tu equipo trabaje más rápido.
             </p>
           </div>
         </div>
@@ -206,25 +210,26 @@
     </section>
   </main>
 
-  <!-- Footer compartido -->
-  <footer class="footer-devcore py-4 mt-5">
+  <!-- Pie de página -->
+  <footer class="footer-ejecutivo py-4 mt-5">
     <div class="container">
       <div class="row align-items-center gy-3 text-center text-md-start">
         <div class="col-md-5">
-          <span class="fw-bold"><i class="bi bi-cpu texto-ambar me-1"></i> DevCore Solutions</span>
-          <span class="texto-suave small d-block d-sm-inline"> &mdash; &copy; 2026 Todos los derechos reservados.</span>
+          <i class="bi bi-code-slash texto-esmeralda"></i> <span class="fw-semibold">DevCore Solutions</span>
+          <span class="texto-secundario small">&mdash; Copyright 2026. Todos los derechos reservados.</span>
         </div>
         <div class="col-md-4 text-center">
-          <div class="btn-group btn-group-sm" role="group" aria-label="Navegación pie de página">
+          <div class="btn-group btn-group-sm" role="group" aria-label="Enlaces rápidos">
             <a href="index.html" class="btn btn-outline-secondary">Inicio</a>
             <a href="nosotros.html" class="btn btn-outline-secondary">Nosotros</a>
             <a href="contactos.html" class="btn btn-outline-secondary">Contactos</a>
           </div>
         </div>
         <div class="col-md-3 text-md-end">
-          <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub" class="redes-link me-3"><i class="bi bi-github"></i></a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="redes-link me-3"><i class="bi bi-linkedin"></i></a>
-          <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="X" class="redes-link"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub" class="enlace-social me-3"><i class="bi bi-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="enlace-social me-3"><i class="bi bi-linkedin"></i></a>
+          <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="X (Twitter)" class="enlace-social me-3"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://discord.com" target="_blank" rel="noopener" aria-label="Discord" class="enlace-social"><i class="bi bi-discord"></i></a>
         </div>
       </div>
     </div>
