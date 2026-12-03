@@ -1,0 +1,197 @@
+/* =========================================================
+   DevCore Solutions - PA4 (Bootstrap 5)
+   Identidad: Midnight Slate & Ámbar Tecnológico
+   ========================================================= */
+
+:root {
+  --bg-principal: #0b1120;
+  --bg-panel: #131c31;
+  --bg-panel-alt: #18233c;
+  --borde-sutil: #263554;
+  --acento-ambar: #f59e0b;
+  --acento-ambar-hover: #fbbf24;
+  --acento-sky: #38bdf8;
+  --texto-principal: #f1f5f9;
+  --texto-secundario: #94a3b8;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-principal);
+  color: var(--texto-principal);
+  padding-top: 74px;
+}
+
+/* Tipografía de marca y encabezados */
+.marca,
+.titulo-destacado {
+  font-family: 'Space Grotesk', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.marca {
+  font-weight: 700;
+  color: var(--texto-principal) !important;
+}
+
+.texto-ambar {
+  color: var(--acento-ambar);
+}
+
+.texto-sky {
+  color: var(--acento-sky);
+}
+
+.texto-suave {
+  color: var(--texto-secundario);
+}
+
+/* Barra de navegación */
+.navbar-devcore {
+  background-color: rgba(11, 17, 32, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--borde-sutil);
+}
+
+.navbar-devcore .nav-link {
+  color: var(--texto-secundario);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar-devcore .nav-link:hover,
+.navbar-devcore .nav-link.active {
+  color: var(--acento-ambar);
+}
+
+.dropdown-menu-dark-custom {
+  background-color: var(--bg-panel);
+  border: 1px solid var(--borde-sutil);
+}
+
+.dropdown-menu-dark-custom .dropdown-item {
+  color: var(--texto-principal);
+}
+
+.dropdown-menu-dark-custom .dropdown-item:hover {
+  background-color: var(--bg-panel-alt);
+  color: var(--acento-ambar);
+}
+
+/* Botón principal de marca */
+.btn-ambar {
+  background-color: var(--acento-ambar);
+  border-color: var(--acento-ambar);
+  color: #0b1120;
+  font-weight: 700;
+}
+
+.btn-ambar:hover {
+  background-color: var(--acento-ambar-hover);
+  border-color: var(--acento-ambar-hover);
+  color: #0b1120;
+}
+
+/* Paneles contenedores (reemplazan estructuras genéricas) */
+.bloque-panel {
+  background-color: var(--bg-panel);
+  border: 1px solid var(--borde-sutil);
+  border-radius: 0.75rem;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.bloque-panel-hover:hover {
+  transform: translateY(-4px);
+  border-color: var(--acento-sky);
+}
+
+.bloque-destacado {
+  background: linear-gradient(135deg, #16223b 0%, #0f172a 100%);
+  border: 1px solid var(--acento-ambar);
+  border-radius: 0.75rem;
+}
+
+/* Carousel */
+.carousel-item img {
+  height: 430px;
+  object-fit: cover;
+  filter: brightness(0.65);
+}
+
+.carousel-caption {
+  background: rgba(11, 17, 32, 0.78);
+  border: 1px solid var(--borde-sutil);
+  border-radius: 0.75rem;
+  padding: 1.1rem 1.5rem;
+  bottom: 2rem;
+}
+
+/* Imágenes de servicios y equipo */
+.img-servicio {
+  height: 210px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.avatar-equipo {
+  width: 135px;
+  height: 135px;
+  object-fit: cover;
+  border: 3px solid var(--acento-ambar);
+}
+
+.badge-icono {
+  width: 64px;
+  height: 64px;
+  background-color: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  color: var(--acento-sky);
+  font-size: 1.75rem;
+}
+
+/* Formularios */
+.campo-oscuro {
+  background-color: var(--bg-principal);
+  border: 1px solid var(--borde-sutil);
+  color: var(--texto-principal);
+}
+
+.campo-oscuro:focus {
+  background-color: var(--bg-principal);
+  border-color: var(--acento-ambar);
+  color: var(--texto-principal);
+  box-shadow: 0 0 0 0.2rem rgba(245, 158, 11, 0.2);
+}
+
+.campo-oscuro::placeholder {
+  color: #64748b;
+}
+
+/* Footer */
+.footer-devcore {
+  background-color: #070b14;
+  border-top: 1px solid var(--borde-sutil);
+}
+
+.redes-link {
+  color: var(--texto-secundario);
+  font-size: 1.25rem;
+  transition: color 0.2s ease;
+}
+
+.redes-link:hover {
+  color: var(--acento-ambar);
+}
+
+@media (max-width: 576px) {
+  .carousel-item img {
+    height: 270px;
+  }
+  .carousel-caption {
+    bottom: 0.75rem;
+    padding: 0.6rem 0.9rem;
+  }
+  .carousel-caption p {
+    display: none;
+  }
+}
