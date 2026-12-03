@@ -1,186 +1,196 @@
 /* =========================================================
    DevCore Solutions - PA4 (Bootstrap 5)
-   Identidad: Midnight Slate & Ámbar Tecnológico
+   Estética: Obsidiana Ejecutivo, Esmeralda & Oro Champán
    ========================================================= */
 
 :root {
-  --bg-principal: #0b1120;
-  --bg-panel: #131c31;
-  --bg-panel-alt: #18233c;
-  --borde-sutil: #263554;
-  --acento-ambar: #f59e0b;
-  --acento-ambar-hover: #fbbf24;
-  --acento-sky: #38bdf8;
-  --texto-principal: #f1f5f9;
-  --texto-secundario: #94a3b8;
+  --bg-obsidiana: #111315;
+  --bg-superficie: #191c1f;
+  --bg-superficie-alt: #212529;
+  --borde-fino: #2e3338;
+  --esmeralda: #10b981;
+  --esmeralda-hover: #059669;
+  --champan: #d4af37;
+  --texto-marfil: #f3f4f6;
+  --texto-gris: #9ca3af;
 }
 
 body {
-  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  background-color: var(--bg-principal);
-  color: var(--texto-principal);
-  padding-top: 74px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-obsidiana);
+  color: var(--texto-marfil);
+  padding-top: 76px;
+  line-height: 1.65;
 }
 
-/* Tipografía de marca y encabezados */
+/* Tipografía formal y estilística */
 .marca,
-.titulo-destacado {
-  font-family: 'Space Grotesk', sans-serif;
-  letter-spacing: -0.02em;
+.titulo-editorial {
+  font-family: 'Playfair Display', Georgia, serif;
+  letter-spacing: 0.01em;
 }
 
 .marca {
   font-weight: 700;
-  color: var(--texto-principal) !important;
+  font-size: 1.35rem;
+  color: var(--texto-marfil) !important;
 }
 
-.texto-ambar {
-  color: var(--acento-ambar);
+.texto-esmeralda {
+  color: var(--esmeralda);
 }
 
-.texto-sky {
-  color: var(--acento-sky);
+.texto-champan {
+  color: var(--champan);
 }
 
-.texto-suave {
-  color: var(--texto-secundario);
+.texto-secundario {
+  color: var(--texto-gris);
 }
 
 /* Barra de navegación */
-.navbar-devcore {
-  background-color: rgba(11, 17, 32, 0.94);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--borde-sutil);
+.navbar-ejecutiva {
+  background-color: rgba(17, 19, 21, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--borde-fino);
 }
 
-.navbar-devcore .nav-link {
-  color: var(--texto-secundario);
+.navbar-ejecutiva .nav-link {
+  color: var(--texto-gris);
   font-weight: 500;
-  transition: color 0.2s ease;
+  font-size: 0.95rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
 }
 
-.navbar-devcore .nav-link:hover,
-.navbar-devcore .nav-link.active {
-  color: var(--acento-ambar);
+.navbar-ejecutiva .nav-link:hover,
+.navbar-ejecutiva .nav-link.active {
+  color: var(--texto-marfil);
+  border-bottom-color: var(--esmeralda);
 }
 
-.dropdown-menu-dark-custom {
-  background-color: var(--bg-panel);
-  border: 1px solid var(--borde-sutil);
+/* Botones personalizados sobre Bootstrap */
+.btn-esmeralda {
+  background-color: var(--esmeralda);
+  border-color: var(--esmeralda);
+  color: #0b0f0d;
+  font-weight: 600;
 }
 
-.dropdown-menu-dark-custom .dropdown-item {
-  color: var(--texto-principal);
+.btn-esmeralda:hover {
+  background-color: var(--esmeralda-hover);
+  border-color: var(--esmeralda-hover);
+  color: #ffffff;
 }
 
-.dropdown-menu-dark-custom .dropdown-item:hover {
-  background-color: var(--bg-panel-alt);
-  color: var(--acento-ambar);
+.btn-outline-champan {
+  color: var(--champan);
+  border-color: var(--champan);
+  font-weight: 500;
 }
 
-/* Botón principal de marca */
-.btn-ambar {
-  background-color: var(--acento-ambar);
-  border-color: var(--acento-ambar);
-  color: #0b1120;
-  font-weight: 700;
+.btn-outline-champan:hover {
+  background-color: var(--champan);
+  border-color: var(--champan);
+  color: #111315;
 }
 
-.btn-ambar:hover {
-  background-color: var(--acento-ambar-hover);
-  border-color: var(--acento-ambar-hover);
-  color: #0b1120;
+/* Contenedores de sección (sin usar .card) */
+.caja-editorial {
+  background-color: var(--bg-superficie);
+  border: 1px solid var(--borde-fino);
+  border-radius: 0.5rem;
+  transition: border-color 0.25s ease, transform 0.25s ease;
 }
 
-/* Paneles contenedores (reemplazan estructuras genéricas) */
-.bloque-panel {
-  background-color: var(--bg-panel);
-  border: 1px solid var(--borde-sutil);
-  border-radius: 0.75rem;
-  transition: transform 0.25s ease, border-color 0.25s ease;
+.caja-editorial-hover:hover {
+  border-color: var(--esmeralda);
+  transform: translateY(-3px);
 }
 
-.bloque-panel-hover:hover {
-  transform: translateY(-4px);
-  border-color: var(--acento-sky);
-}
-
-.bloque-destacado {
-  background: linear-gradient(135deg, #16223b 0%, #0f172a 100%);
-  border: 1px solid var(--acento-ambar);
-  border-radius: 0.75rem;
+.caja-destacada-oro {
+  background: linear-gradient(145deg, #1d2125 0%, #14171a 100%);
+  border: 1px solid var(--borde-fino);
+  border-left: 4px solid var(--champan);
+  border-radius: 0.5rem;
 }
 
 /* Carousel */
 .carousel-item img {
-  height: 430px;
+  height: 450px;
   object-fit: cover;
-  filter: brightness(0.65);
+  filter: brightness(0.55) contrast(1.05);
 }
 
 .carousel-caption {
-  background: rgba(11, 17, 32, 0.78);
-  border: 1px solid var(--borde-sutil);
-  border-radius: 0.75rem;
-  padding: 1.1rem 1.5rem;
-  bottom: 2rem;
+  background: rgba(17, 19, 21, 0.82);
+  border: 1px solid var(--borde-fino);
+  border-left: 3px solid var(--esmeralda);
+  border-radius: 0.4rem;
+  padding: 1.25rem 1.75rem;
+  bottom: 2.2rem;
 }
 
-/* Imágenes de servicios y equipo */
-.img-servicio {
-  height: 210px;
+/* Imágenes y elementos gráficos */
+.img-proyecto {
+  height: 215px;
   width: 100%;
   object-fit: cover;
+  border-bottom: 1px solid var(--borde-fino);
 }
 
-.avatar-equipo {
-  width: 135px;
-  height: 135px;
+.retrato-equipo {
+  width: 130px;
+  height: 130px;
   object-fit: cover;
-  border: 3px solid var(--acento-ambar);
+  border: 2px solid var(--champan);
+  padding: 3px;
+  background-color: var(--bg-obsidiana);
 }
 
-.badge-icono {
-  width: 64px;
-  height: 64px;
-  background-color: rgba(56, 189, 248, 0.12);
-  border: 1px solid rgba(56, 189, 248, 0.35);
-  color: var(--acento-sky);
-  font-size: 1.75rem;
+.sello-icono {
+  width: 56px;
+  height: 56px;
+  background-color: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: var(--esmeralda);
+  font-size: 1.5rem;
 }
 
-/* Formularios */
-.campo-oscuro {
-  background-color: var(--bg-principal);
-  border: 1px solid var(--borde-sutil);
-  color: var(--texto-principal);
+/* Inputs del formulario */
+.input-obsidiana {
+  background-color: var(--bg-obsidiana);
+  border: 1px solid var(--borde-fino);
+  color: var(--texto-marfil);
+  border-radius: 0.375rem;
 }
 
-.campo-oscuro:focus {
-  background-color: var(--bg-principal);
-  border-color: var(--acento-ambar);
-  color: var(--texto-principal);
-  box-shadow: 0 0 0 0.2rem rgba(245, 158, 11, 0.2);
+.input-obsidiana:focus {
+  background-color: var(--bg-obsidiana);
+  border-color: var(--esmeralda);
+  color: var(--texto-marfil);
+  box-shadow: 0 0 0 0.2rem rgba(16, 185, 129, 0.18);
 }
 
-.campo-oscuro::placeholder {
-  color: #64748b;
+.input-obsidiana::placeholder {
+  color: #6b7280;
 }
 
 /* Footer */
-.footer-devcore {
-  background-color: #070b14;
-  border-top: 1px solid var(--borde-sutil);
+.footer-ejecutivo {
+  background-color: #0c0d0f;
+  border-top: 1px solid var(--borde-fino);
 }
 
-.redes-link {
-  color: var(--texto-secundario);
-  font-size: 1.25rem;
+.enlace-social {
+  color: var(--texto-gris);
+  font-size: 1.2rem;
   transition: color 0.2s ease;
 }
 
-.redes-link:hover {
-  color: var(--acento-ambar);
+.enlace-social:hover {
+  color: var(--champan);
 }
 
 @media (max-width: 576px) {
@@ -189,7 +199,7 @@ body {
   }
   .carousel-caption {
     bottom: 0.75rem;
-    padding: 0.6rem 0.9rem;
+    padding: 0.7rem 1rem;
   }
   .carousel-caption p {
     display: none;
